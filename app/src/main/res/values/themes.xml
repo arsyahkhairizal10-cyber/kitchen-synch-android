@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KitchenSynch" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ks_orange_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/ks_orange_soft_bg</item>
+        <item name="colorOnPrimaryContainer">@color/ks_orange_primary</item>
+
+        <item name="colorSecondary">@color/ks_orange_deep</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/ks_orange_soft_bg</item>
+        <item name="colorOnSecondaryContainer">@color/ks_orange_primary</item>
+
+        <item name="android:colorBackground">@color/ks_canvas</item>
+        <item name="colorSurface">@color/ks_surface</item>
+        <item name="colorOnSurface">@color/ks_text_primary</item>
+        <item name="colorSurfaceVariant">@color/ks_elevated</item>
+        <item name="colorOnSurfaceVariant">@color/ks_text_secondary</item>
+        <item name="colorSurfaceContainer">@color/ks_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/ks_elevated</item>
+        <item name="colorOutline">@color/ks_border</item>
+        <item name="colorOutlineVariant">@color/ks_border</item>
+
+        <item name="android:windowBackground">@color/ks_canvas</item>
+        <item name="android:statusBarColor">@color/ks_canvas</item>
+        <item name="android:navigationBarColor">@color/ks_surface</item>
+    </style>
+
+    <style name="Widget.KitchenSynch.BottomNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/ks_orange_soft_bg</item>
+    </style>
+
+    <style name="Widget.KitchenSynch.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg_selector</item>
+        <item name="chipStrokeColor">@color/chip_stroke_selector</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/chip_text_selector</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipCornerRadius">10dp</item>
+    </style>
+</resources>

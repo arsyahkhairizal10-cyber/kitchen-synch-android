@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kitchen Synch Official Dark Mode Palette -->
+    <color name="ks_canvas">#0B0C0E</color>
+    <color name="ks_surface">#181A1F</color>
+    <color name="ks_elevated">#20232A</color>
+    <color name="ks_border">#2A2D35</color>
+
+    <color name="ks_orange_primary">#F97316</color>
+    <color name="ks_orange_deep">#EA580C</color>
+    <color name="ks_orange_soft_bg">#2B180B</color>
+    <color name="ks_orange_border">#66F97316</color>
+
+    <color name="ks_text_primary">#F9FAFB</color>
+    <color name="ks_text_secondary">#9CA3AF</color>
+    <color name="ks_text_muted">#6B7280</color>
+
+    <color name="ks_green_text">#22C55E</color>
+    <color name="ks_green_bright">#4ADE80</color>
+    <color name="ks_green_bg">#13261B</color>
+    <color name="ks_green_border">#166534</color>
+
+    <color name="ks_red_text">#FCA5A5</color>
+    <color name="ks_red_bg">#3F1518</color>
+    <color name="ks_red_border">#7F1D1D</color>
+
+    <color name="ks_amber_text">#FBBF24</color>
+    <color name="ks_amber_bg">#2B1A0B</color>
+    <color name="ks_amber_border">#92400E</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

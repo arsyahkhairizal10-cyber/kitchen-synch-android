@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <!-- Dark warm gradient backdrop -->
+    <path
+        android:fillColor="#20232A"
+        android:pathData="M0,0h160v160h-160z" />
+    <!-- Ambient orange glow arc -->
+    <path
+        android:fillColor="#2B180B"
+        android:pathData="M80,14A66,66 0 1,1 80,146A66,66 0 1,1 80,14Z" />
+    <!-- Subtle inner ring -->
+    <path
+        android:fillColor="#181A1F"
+        android:pathData="M80,22A58,58 0 1,1 80,138A58,58 0 1,1 80,22Z" />
+    <!-- Developer shoulders / hoodie silhouette -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M34,142c4,-26 22,-42 46,-42s42,16 46,42c-13,10 -29,16 -46,16S47,152 34,142z" />
+    <!-- Shirt collar accent -->
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M66,102l14,16 14,-16c-4,-1 -9,-2 -14,-2S70,101 66,102z" />
+    <!-- Neck -->
+    <path
+        android:fillColor="#E2B49A"
+        android:pathData="M71,86h18v18h-18z" />
+    <!-- Head -->
+    <path
+        android:fillColor="#F3C6AE"
+        android:pathData="M80,44c14.5,0 24,11 24,25.5C104,84 93.5,94 80,94S56,84 56,69.5C56,55 65.5,44 80,44z" />
+    <!-- Modern hair silhouette -->
+    <path
+        android:fillColor="#111318"
+        android:pathData="M54,68c0,-18 11,-30 27,-30 14,0 25,9 26,24 0,3 -1,7 -3,9 -2,-10 -9,-16 -22,-16 -13,0 -21,6 -24,15 -2,-1 -4,-1 -4,-2z" />
+    <!-- Subtle glasses frame (developer touch) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M62,67h14v9h-14zM84,67h14v9h-14zM76,71h8"
+        android:strokeWidth="2.4"
+        android:strokeColor="#2A2D35" />
+    <!-- Gentle smile -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M73,82c4,4 10,4 14,0"
+        android:strokeWidth="2.4"
+        android:strokeColor="#9C644C"
+        android:strokeLineCap="round" />
+    <!-- Kitchen Synch orange corner badge -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M116,112A16,16 0 1,1 116,144A16,16 0 1,1 116,112Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M112,122l-4,6 4,6M120,122l4,6 -4,6"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

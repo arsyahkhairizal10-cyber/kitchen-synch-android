@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kitchen Synch</string>
+    <string name="app_subtitle">Katalog Produk F&amp;B • API Live</string>
+
+    <!-- Navigation & AppBar -->
+    <string name="nav_products">Produk</string>
+    <string name="nav_profile">Profil</string>
+    <string name="title_products">Kitchen Synch</string>
+    <string name="title_product_detail">Detail Produk</string>
+    <string name="title_profile">Profil Developer</string>
+    <string name="action_refresh">Muat Ulang</string>
+    <string name="action_server_settings">Atur Server API</string>
+
+    <!-- Product List -->
+    <string name="search_hint">Cari menu, kategori, atau stasiun…</string>
+    <string name="category_all">Semua</string>
+    <string name="status_available">TERSEDIA</string>
+    <string name="status_sold_out">HABIS</string>
+    <string name="status_loading">Memuat data produk dari API Kitchen Synch…</string>
+    <string name="empty_search_title">Produk tidak ditemukan</string>
+    <string name="empty_search_subtitle">Coba ubah kata kunci pencarian atau pilih kategori lain.</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="change_server">Atur Server</string>
+    <string name="offline_banner_title">Mode Fallback Offline</string>
+    <string name="live_api_badge">API LIVE</string>
+    <string name="offline_badge">OFFLINE FALLBACK</string>
+    <string name="outlet_header_title">Tellcome F&amp;B Outlet • KS-8616</string>
+    <string name="desc_product_image">Gambar Produk</string>
+    <string name="desc_developer_avatar">Foto Profil Developer</string>
+
+    <!-- Product Detail -->
+    <string name="label_price">Harga Menu</string>
+    <string name="label_prep_time">Estimasi Masak</string>
+    <string name="label_station">Stasiun Dapur</string>
+    <string name="label_category">Kategori</string>
+    <string name="label_stock">Ketersediaan</string>
+    <string name="label_description">Deskripsi Produk</string>
+    <string name="label_api_metadata">Informasi API Kitchen Synch</string>
+    <string name="stock_ready_desc">Siap Dipesan</string>
+    <string name="stock_empty_desc">Stok Habis</string>
+    <string name="no_description">Deskripsi menu belum ditambahkan oleh outlet.</string>
+
+    <!-- Server Settings Dialog -->
+    <string name="server_dialog_title">Pengaturan API Kitchen Synch</string>
+    <string name="server_dialog_desc">Hubungkan ke backend Node.js Kitchen Synch (port 3000) untuk memuat katalog produk secara langsung.</string>
+    <string name="label_base_url">Base URL Server</string>
+    <string name="hint_base_url">http://10.0.2.2:3000/</string>
+    <string name="label_tenant_id">Tenant ID Outlet (Opsional)</string>
+    <string name="hint_tenant_id">11111111-1111-4111-8111-111111118616</string>
+    <string name="label_endpoint_mode">Endpoint Produk</string>
+    <string name="endpoint_public">GET /api/public/menus</string>
+    <string name="endpoint_all">GET /api/menus (Semua Outlet)</string>
+    <string name="preset_emulator">Emulator (10.0.2.2)</string>
+    <string name="preset_localhost">USB / Localhost</string>
+    <string name="btn_save_reload">Simpan &amp; Muat</string>
+    <string name="btn_reset_default">Reset</string>
+    <string name="btn_cancel">Batal</string>
+
+    <!-- Developer Profile (Ketentuan No. 4) -->
+    <string name="profile_section_header">INFORMASI DEVELOPER</string>
+    <string name="profile_app_section_header">TENTANG APLIKASI</string>
+    <string name="dev_name">Arsyah Khairizal</string>
+    <string name="dev_role">Mobile Developer • NIM 6304240068</string>
+    <string name="dev_email">makrempitt012@gmail.com</string>
+    <string name="dev_phone">0895-2232-4356</string>
+    <string name="dev_prodi">D4 Rekayasa Perangkat Lunak</string>
+    <string name="dev_jurusan">Teknik Informatika</string>
+    <string name="dev_campus">Politeknik Negeri Bengkalis</string>
+
+    <string name="label_dev_name">Nama Lengkap</string>
+    <string name="label_dev_email">Email</string>
+    <string name="label_dev_phone">No. HP / WhatsApp</string>
+    <string name="label_dev_prodi">Program Studi</string>
+    <string name="label_dev_jurusan">Jurusan</string>
+    <string name="label_dev_campus">Perguruan Tinggi</string>
+    <string name="app_about_name">Kitchen Synch Android</string>
+    <string name="app_about_desc">Aplikasi praktikum UAS Pemrograman Mobile untuk memuat katalog produk dari REST API Kitchen Synch menggunakan Kotlin, Retrofit, Glide, RecyclerView, Material AppBar, dan Bottom Navigation.</string>
+</resources>
